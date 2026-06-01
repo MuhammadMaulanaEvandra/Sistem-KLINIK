@@ -1,0 +1,6 @@
+2026-06-01 12:41:09 - Sync Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'PX-2026-0003' for key 'PRIMARY'
+2026-06-01 12:41:09 - Sync Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'PX-2026-0003' for key 'PRIMARY'
+2026-06-01 12:41:55 - Sync Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'A-045' for key 'PRIMARY'
+2026-06-01 12:41:55 - Sync Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'A-045' for key 'PRIMARY'
+2026-06-01 12:43:12 - Sync Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'PX-2026-0003' for key 'PRIMARY'
+2026-06-01 12:43:12 - Sync Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'PX-2026-0003' for key 'PRIMARY'
